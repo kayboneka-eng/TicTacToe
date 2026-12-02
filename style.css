@@ -1,0 +1,43 @@
+.cell{
+    width: 100px;
+    height: 100px;
+    border: 1px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+}
+.gameboard{
+    display: grid;
+    grid-template-columns: repeat(3,100px);
+    gap: 5px;
+}
+.header{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 40px;
+    color: rgb(214, 118, 0);
+}
+.text-container{
+    display: flex;
+    gap :30px;
+    color: rgb(136, 95, 33);
+}
+.one,.two{
+    max-height: 50px;
+}
+button{
+    max-height: 40px;
+    border: none;
+    background: rgb(124, 124, 227);
+    font-size: 20px;
+    border-radius: 20px;
+}
+button:focus:active{
+    background-color: rgb(189, 189, 255);
+}
+.sec{
+    font-size: 30px;
+    display: flex;
+    flex-direction: row;
+    width: 700px;
+}
